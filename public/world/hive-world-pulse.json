@@ -8,12 +8,12 @@
   },
   "canon_rule": "Browser Shell shows world state; it does not canonize world state.",
   "cycle": "C-510",
-  "generated_at": "2026-11-29T08:24:36.275544Z",
-  "idempotency_key": "mobius-browser-shell:HIVE_WORLD_PULSE_V1:C-510:7b3519d1e0954c6e:fetch-hive-world",
+  "generated_at": "2026-11-29T17:05:29.946879Z",
+  "idempotency_key": "mobius-browser-shell:HIVE_WORLD_PULSE_V1:C-510:0df1a51a8c9443fa:fetch-hive-world",
   "node_id": "mobius-browser-shell",
   "schema": "HIVE_WORLD_PULSE_V1",
-  "source_hash": "7b3519d1e0954c6e9b0d7093feba381bc5121b0f635fefe10dfc3eceff30fb4d",
-  "terminal_gi": 0.64,
+  "source_hash": "0df1a51a8c9443fa85eca8d888d8e7c64889096d9d87df3cbd2bf18b38815b77",
+  "terminal_gi": 0.75,
   "terminal_snapshot_available": true,
   "terminal_snapshot_error": null,
   "world": {
@@ -22,7 +22,7 @@
       "active_event_id": "signal-fog",
       "active_quest_id": "restore-the-beacon",
       "active_sentinel_id": "zeus",
-      "cycle_id": "C-509",
+      "cycle_id": "C-510",
       "ingest_health": {
         "cycle_state": true,
         "mobius_pulse": true,
@@ -33,14 +33,14 @@
         "kv_degraded"
       ],
       "signals": {
-        "gi": 0.92,
+        "gi": 0.64,
         "kv_status": "degraded",
-        "vault_progress": 0.769
+        "vault_progress": 0.774
       },
-      "updated_at": "2026-11-29T02:15:33.807Z"
+      "updated_at": "2026-11-29T10:51:17.303Z"
     },
     "event": {
-      "cycle_id": "C-509",
+      "cycle_id": "C-510",
       "description": "The lattice is visible, but unstable. Memory remains, live sight fades.",
       "id": "signal-fog",
       "sentinel_owner": "zeus",
@@ -58,11 +58,11 @@
         "overlay": "fog",
         "priority": 1
       },
-      "updated_at": "2026-11-29T02:15:33.807Z"
+      "updated_at": "2026-11-29T10:51:17.303Z"
     },
     "quest": {
       "assigned_by": "zeus",
-      "cycle_id": "C-509",
+      "cycle_id": "C-510",
       "description": "Re-establish live signal continuity across the Castle.",
       "id": "restore-the-beacon",
       "progress": 0,
@@ -91,7 +91,7 @@
       ],
       "title": "Restore the Beacon",
       "type": "stability_quest",
-      "updated_at": "2026-11-29T02:15:33.807Z"
+      "updated_at": "2026-11-29T10:51:17.303Z"
     },
     "repo": "kaizencycle/mobius-hive",
     "sentinel": null
