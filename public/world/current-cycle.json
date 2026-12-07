@@ -1,6 +1,6 @@
 {
   "cycle_id": "C-517",
-  "updated_at": "2026-12-06T21:18:03.016Z",
+  "updated_at": "2026-12-07T02:46:41.250Z",
   "rules_fired": [
     "kv_degraded"
   ],
@@ -9,8 +9,8 @@
   "active_sentinel_id": "zeus",
   "signals": {
     "kv_status": "degraded",
-    "gi": 0.791,
-    "vault_progress": 0.789
+    "gi": 0.794,
+    "vault_progress": 0.79
   },
   "ingest_health": {
     "terminal_snapshot": true,
