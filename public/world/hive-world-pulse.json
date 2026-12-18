@@ -8,12 +8,12 @@
   },
   "canon_rule": "Browser Shell shows world state; it does not canonize world state.",
   "cycle": "C-529",
-  "generated_at": "2026-12-18T14:47:02.292078Z",
-  "idempotency_key": "mobius-browser-shell:HIVE_WORLD_PULSE_V1:C-529:488ec9e222c6c9a0:fetch-hive-world",
+  "generated_at": "2026-12-18T19:34:26.605365Z",
+  "idempotency_key": "mobius-browser-shell:HIVE_WORLD_PULSE_V1:C-529:1dd8b643460f39c1:fetch-hive-world",
   "node_id": "mobius-browser-shell",
   "schema": "HIVE_WORLD_PULSE_V1",
-  "source_hash": "488ec9e222c6c9a09ab29376bc48d9c7d779789e6676556316deaf226ba4bf2c",
-  "terminal_gi": 0.74,
+  "source_hash": "1dd8b643460f39c1e5ea93bc9467ce695ec34b86177e03dcfed9470617c330a7",
+  "terminal_gi": 0.778,
   "terminal_snapshot_available": true,
   "terminal_snapshot_error": null,
   "world": {
@@ -35,9 +35,9 @@
       "signals": {
         "gi": 0.74,
         "kv_status": "degraded",
-        "vault_progress": 0.79
+        "vault_progress": 0.784
       },
-      "updated_at": "2026-12-18T10:49:37.384Z"
+      "updated_at": "2026-12-18T16:39:00.661Z"
     },
     "event": {
       "cycle_id": "C-529",
@@ -58,7 +58,7 @@
         "overlay": "fog",
         "priority": 1
       },
-      "updated_at": "2026-12-18T10:49:37.384Z"
+      "updated_at": "2026-12-18T16:39:00.661Z"
     },
     "quest": {
       "assigned_by": "zeus",
@@ -91,7 +91,7 @@
       ],
       "title": "Restore the Beacon",
       "type": "stability_quest",
-      "updated_at": "2026-12-18T10:49:37.384Z"
+      "updated_at": "2026-12-18T16:39:00.661Z"
     },
     "repo": "kaizencycle/mobius-hive",
     "sentinel": null
