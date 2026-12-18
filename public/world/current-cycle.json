@@ -1,6 +1,6 @@
 {
   "cycle_id": "C-528",
-  "updated_at": "2026-12-17T20:29:15.565Z",
+  "updated_at": "2026-12-17T23:49:21.973Z",
   "rules_fired": [
     "kv_degraded"
   ],
@@ -10,7 +10,7 @@
   "signals": {
     "kv_status": "degraded",
     "gi": 0.75,
-    "vault_progress": 0.787
+    "vault_progress": 0.811
   },
   "ingest_health": {
     "terminal_snapshot": true,
