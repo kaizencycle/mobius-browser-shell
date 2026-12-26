@@ -1,6 +1,6 @@
 {
   "cycle_id": "C-537",
-  "updated_at": "2026-12-26T08:41:17.912Z",
+  "updated_at": "2026-12-26T15:18:57.639Z",
   "rules_fired": [
     "kv_degraded"
   ],
@@ -9,13 +9,13 @@
   "active_sentinel_id": "zeus",
   "signals": {
     "kv_status": "degraded",
-    "gi": 0.71,
-    "vault_progress": 0.794
+    "gi": 0.74,
+    "vault_progress": 0.786
   },
   "ingest_health": {
     "terminal_snapshot": true,
-    "cycle_state": true,
-    "mobius_pulse": true,
+    "cycle_state": false,
+    "mobius_pulse": false,
     "oaa_kv_latest": false
   }
 }
